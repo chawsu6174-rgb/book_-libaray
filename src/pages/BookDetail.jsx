@@ -4,13 +4,13 @@ function BookDetail() {
   const { id } = useParams();
 
   return (
-    <main className="detail-card">
-      <h1>Book Details</h1>
-      <p className="book-id-text">Book ID: {id}</p>
-      <Link className="back-link" to="/books">
-        Back to Catalog
-      </Link>
-    </main>
+    <div className="detail-box">
+      <h2>Book Details</h2>
+      <p>
+        <strong>Book ID: {id}</strong>
+      </p>
+      <Link to="/books">Back to Catalog</Link>
+    </div>
   );
 }
 

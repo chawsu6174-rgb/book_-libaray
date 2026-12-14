@@ -2,20 +2,11 @@ import { Link, Outlet } from "react-router-dom";
 
 function BooksLayout() {
   return (
-    <div className="page-container">
-      <header className="top-bar">
-        <Link className="brand-link" to="/">
-          Book Library
-        </Link>
-        <nav className="top-nav">
-          <Link className="nav-link" to="/">
-            Home
-          </Link>
-          <Link className="nav-link" to="/books">
-            Catalog
-          </Link>
-        </nav>
-      </header>
+    <div className="container">
+      <nav className="nav-links">
+        <Link to="/">Home</Link>
+        <Link to="/books">All Books</Link>
+      </nav>
       <Outlet />
     </div>
   );

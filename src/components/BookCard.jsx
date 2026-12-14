@@ -1,27 +1,14 @@
 import { Link } from "react-router-dom";
 
-function BookCard({ bookId, title, author, genre, availability, url }) {
-  const isAvailable = availability.toLowerCase() === "available";
-  const targetUrl = url || `/books/${bookId}`;
-
+function BookCard({ title, author, genre, availability, url }) {
   return (
-    <article className="book-card">
-      <div className="book-card-header">
-        <span className="genre-badge">{genre}</span>
-        <span
-          className={`availability-badge ${
-            isAvailable ? "available" : "on-loan"
-          }`}
-        >
-          {availability}
-        </span>
-      </div>
-      <h3 className="book-title">{title}</h3>
-      <p className="book-author">{author}</p>
-      <Link className="view-book-link" to={targetUrl}>
-        View book
-      </Link>
-    </article>
+    <div className="book-card">
+      <h3>{title}</h3>
+      <p>Author: {author}</p>
+      <p>Genre: {genre}</p>
+      <p>Availability: {availability}</p>
+      <Link to={url}>View book</Link>
+    </div>
   );
 }
 
