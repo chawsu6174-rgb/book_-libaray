@@ -2,65 +2,71 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
   padding: 24px;
-  background-color: #f9f9f9;
-  color: #222;
+  background-color: #ffffff;
+  color: #333333;
+  font-size: 15px;
 }
 
 .container {
-  max-width: 800px;
+  max-width: 860px;
   margin: 0 auto;
+}
+
+a {
+  color: #0f6cbf;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
 }
 
 .nav-links {
   display: flex;
   gap: 16px;
-  margin-bottom: 20px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #ddd;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .genre-links {
   display: flex;
-  gap: 12px;
-  align-items: center;
-  margin-bottom: 16px;
+  gap: 14px;
+  margin-bottom: 14px;
 }
 
 .selected-genre {
   font-weight: bold;
-  margin-bottom: 16px;
+  margin: 0 0 12px;
 }
 
-.book-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 16px;
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
 }
 
-.book-card {
-  background-color: #fff;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  padding: 16px;
+.book-table thead tr {
+  background-color: #edf4f6;
+  border-bottom: 1px solid #dee2e6;
 }
 
-.book-card h3 {
-  margin-top: 0;
-  margin-bottom: 8px;
+.book-table th {
+  padding: 10px 14px;
+  font-weight: 700;
+  color: #222222;
 }
 
-.book-card p {
-  margin: 4px 0;
+.book-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #ececec;
+  color: #444444;
 }
 
-.book-card a {
-  display: inline-block;
-  margin-top: 10px;
+.book-table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
 }
 
-.detail-box {
-  background-color: #fff;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  padding: 20px;
+.book-table tbody tr:nth-child(even) {
+  background-color: #f7f7f7;
 }
